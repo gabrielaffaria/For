@@ -1,0 +1,4 @@
+C:\Users\49210334809\Desktop\Woskpace\Lp\for\obj\Debug\net9.0\for.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\49210334809\Desktop\Woskpace\Lp\for\obj\Debug\net9.0\for.AssemblyInfoInputs.cache
+C:\Users\49210334809\Desktop\Woskpace\Lp\for\obj\Debug\net9.0\for.AssemblyInfo.cs
+C:\Users\49210334809\Desktop\Woskpace\Lp\for\obj\Debug\net9.0\for.csproj.CoreCompileInputs.cache
